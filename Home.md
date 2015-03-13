@@ -84,8 +84,7 @@ A ham radio contest log program that features a software-defined radio (SDR) ban
 Supports two radios (SO2R). Here just one radio is on:
 
 
-![http://so2sdr.googlecode.com/hg/img/screenshot-main.png](http://so2sdr.googlecode.com/hg/img/screenshot-main.png)
-
+[[images/screenshot-main.png]]
 
 ## Bandmap (V1.0.0)
 
